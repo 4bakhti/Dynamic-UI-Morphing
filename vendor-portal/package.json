@@ -10,26 +10,26 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@ai-sdk/google": "^3.0.146",
-    "@ai-sdk/openai": "^3.0.84",
-    "ai": "^6.0.224",
-    "lucide-react": "^1.21.0",
-    "next": "^15.5.20",
+    "@ai-sdk/google": "^3.0.155",
+    "@ai-sdk/openai": "^3.0.150",
+    "ai": "^6.0.349",
+    "lucide-react": "^1.94.0",
+    "next": "^15.5.31",
     "prism-react-renderer": "^2.4.1",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "zod": "^4.6.7"
   },
   "optionalDependencies": {
-    "@upstash/ratelimit": "^2.0.8",
+    "@upstash/ratelimit": "^2.2.4",
     "@upstash/redis": "^1.38.0"
   },
   "devDependencies": {
     "@types/node": "^20.16.0",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
-    "autoprefixer": "^10.4.20",
-    "postcss": "^8.5.10",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
     "tailwindcss": "^3.4.14",
     "typescript": "^5.6.3",
     "vitest": "^4.1.12"
